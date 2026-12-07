@@ -1,0 +1,19 @@
+AC | 状态项 | 期望值 | 实测值 | 证据文件
+AC1 | 改写候选丢弃数 | 6 | 6 | evidence/ac2318-verdicts.json
+AC1 | 拼接候选丢弃数 | 3 | 3 | evidence/ac2318-verdicts.json
+AC1 | 逐字候选保留数 | 6 | 6 | evidence/ac2318-verdicts.json
+AC1 | 跨段候选保留数 | 3 | 3 | evidence/ac2318-verdicts.json
+AC1 | 同音候选丢弃数 | 2 | 2 | evidence/ac2318-verdicts.json
+AC2 | 参与时间戳核对的金句数 | >=10 | 13 | evidence/ac2318-timeline.png
+AC2 | start_ms 最大误差(ms) | <=1000 | 73 | evidence/ac2318-timeline.png
+AC2 | end_ms 最大误差(ms) | <=1000 | 131 | evidence/ac2318-timeline.png
+AC2 | start_ms 中位误差(ms) | <=150 | 0 | evidence/ac2318-timeline.png
+AC2 | 走比例估算分支的金句数 | >=1 | 9 | evidence/ac2318-verdicts.json
+AC3 | Jaccard>=0.8 被判重复的候选数 | >=2 | 3 | evidence/ac2318-verdicts.json
+AC3 | 重复组保留条数(应为1) | 1 | 1 | evidence/ac2318-verdicts.json
+AC3 | 重复候选最小相似度 | >=0.8 | 0.9091 | evidence/ac2318-verdicts.json
+AC3 | 无已有金句时同句保留 | True | True | evidence/ac2318-verdicts.json
+TOTAL | 候选总数 | 30 | 30 | evidence/ac2318-verdicts.json
+TOTAL | 保留数 | 13 | 13 | evidence/ac2318-verdicts.json
+TOTAL | not_verbatim 丢弃数 | 14 | 14 | evidence/ac2318-verdicts.json
+TOTAL | duplicate 丢弃数 | 3 | 3 | evidence/ac2318-verdicts.json

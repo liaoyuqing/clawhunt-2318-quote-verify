@@ -1,0 +1,977 @@
+{
+  "transcript_id": "tr_fiction_001",
+  "stats": {
+    "total": 30,
+    "kept": 13,
+    "discarded_total": 17,
+    "discarded": {
+      "not_verbatim": 14,
+      "duplicate": 3
+    },
+    "verdicts": [
+      {
+        "candidate_id": "c28_punct_only",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c29_empty",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c03_exact_s9",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c25_dup_long",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c01_exact_s1",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c24_out_of_window",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c10_span_3_4",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c19_splice_2_4",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c04_punct_keep_orig",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c20_splice_3_6",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c21_splice_1_9",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c13_rewrite_paraphrase",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c14_rewrite_reorder",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c02_exact_s6",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c15_rewrite_addword",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c07_fullwidth_digit",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c22_homophone",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c11_span_6_7",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c23_homophone_2",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c16_rewrite_synonym",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c09_filler_removed",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c17_rewrite_condense",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c05_punct_removed",
+        "kept": false,
+        "discard_reason": "duplicate",
+        "similarity": 1.0,
+        "duplicate_of": "c04_punct_keep_orig"
+      },
+      {
+        "candidate_id": "c12_span_1_2",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c08_fullwidth_mixed",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c18_rewrite_negation",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c06_punct_swapped",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c30_short_s2",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      {
+        "candidate_id": "c26_dup_short",
+        "kept": false,
+        "discard_reason": "duplicate",
+        "similarity": 0.9091,
+        "duplicate_of": "c25_dup_long"
+      },
+      {
+        "candidate_id": "c27_dup_similar",
+        "kept": false,
+        "discard_reason": "duplicate",
+        "similarity": 0.9091,
+        "duplicate_of": "c25_dup_long"
+      }
+    ]
+  },
+  "kept": [
+    {
+      "candidate_id": "c01_exact_s1",
+      "text": "我们做会员空间，本质上不是租场地，而",
+      "normalized_text": "我们做会员空间本质上不是租场地而",
+      "start_seq": 1,
+      "end_seq": 1,
+      "start_offset": 0,
+      "end_offset": 17,
+      "start_ms": 1153,
+      "end_ms": 4779,
+      "time_source": "char",
+      "rank": 0.91,
+      "expect": {
+        "start_seq": 1,
+        "end_seq": 1,
+        "start_offset": 0,
+        "end_offset": 17,
+        "start_ms": 1153,
+        "end_ms": 4779
+      },
+      "start_error_ms": 0,
+      "end_error_ms": 0
+    },
+    {
+      "candidate_id": "c02_exact_s6",
+      "text": "资源对接最难的不是介绍认识，而是判断两边到",
+      "normalized_text": "资源对接最难的不是介绍认识而是判断两边到",
+      "start_seq": 6,
+      "end_seq": 6,
+      "start_offset": 0,
+      "end_offset": 20,
+      "start_ms": 39860,
+      "end_ms": 44264,
+      "time_source": "segment_ratio",
+      "rank": 0.77,
+      "expect": {
+        "start_seq": 6,
+        "end_seq": 6,
+        "start_offset": 0,
+        "end_offset": 20,
+        "start_ms": 39860,
+        "end_ms": 44233
+      },
+      "start_error_ms": 0,
+      "end_error_ms": 31
+    },
+    {
+      "candidate_id": "c03_exact_s9",
+      "text": "当图谱跑起来以后，招商就不再是",
+      "normalized_text": "当图谱跑起来以后招商就不再是",
+      "start_seq": 9,
+      "end_seq": 9,
+      "start_offset": 0,
+      "end_offset": 14,
+      "start_ms": 61359,
+      "end_ms": 64198,
+      "time_source": "segment_ratio",
+      "rank": 0.95,
+      "expect": {
+        "start_seq": 9,
+        "end_seq": 9,
+        "start_offset": 0,
+        "end_offset": 14,
+        "start_ms": 61359,
+        "end_ms": 64067
+      },
+      "start_error_ms": 0,
+      "end_error_ms": 131
+    },
+    {
+      "candidate_id": "c04_punct_keep_orig",
+      "text": "所以第一件事，就是把会员数据沉淀下来，让每一次对接",
+      "normalized_text": "所以第一件事把会员数据沉淀下来让每一次对接",
+      "start_seq": 3,
+      "end_seq": 3,
+      "start_offset": 0,
+      "end_offset": 24,
+      "start_ms": 17392,
+      "end_ms": 22504,
+      "time_source": "char",
+      "rank": 0.83,
+      "expect": {
+        "start_seq": 3,
+        "end_seq": 3,
+        "start_offset": 0,
+        "end_offset": 24,
+        "start_ms": 17392,
+        "end_ms": 22504
+      },
+      "start_error_ms": 0,
+      "end_error_ms": 0
+    },
+    {
+      "candidate_id": "c06_punct_swapped",
+      "text": "如果没有数据中台；销售走了；客户关系也就跟着",
+      "normalized_text": "如果没有数据中台销售走了客户关系也就跟着",
+      "start_seq": 4,
+      "end_seq": 4,
+      "start_offset": 0,
+      "end_offset": 21,
+      "start_ms": 25273,
+      "end_ms": 29818,
+      "time_source": "segment_ratio",
+      "rank": 0.58,
+      "expect": {
+        "start_seq": 4,
+        "end_seq": 4,
+        "start_offset": 0,
+        "end_offset": 21,
+        "start_ms": 25273,
+        "end_ms": 29801
+      },
+      "start_error_ms": 0,
+      "end_error_ms": 17
+    },
+    {
+      "candidate_id": "c07_fullwidth_digit",
+      "text": "我们把招商拆成　７　个动作，从线索到签约",
+      "normalized_text": "我们把招商拆成7个动作从线索到签约",
+      "start_seq": 5,
+      "end_seq": 5,
+      "start_offset": 0,
+      "end_offset": 19,
+      "start_ms": 31767,
+      "end_ms": 35697,
+      "time_source": "char",
+      "rank": 0.74,
+      "expect": {
+        "start_seq": 5,
+        "end_seq": 5,
+        "start_offset": 0,
+        "end_offset": 19,
+        "start_ms": 31767,
+        "end_ms": 35697
+      },
+      "start_error_ms": 0,
+      "end_error_ms": 0
+    },
+    {
+      "candidate_id": "c08_fullwidth_mixed",
+      "text": "成　７　个动作，从线索到签约",
+      "normalized_text": "成7个动作从线索到签约",
+      "start_seq": 5,
+      "end_seq": 5,
+      "start_offset": 6,
+      "end_offset": 19,
+      "start_ms": 32786,
+      "end_ms": 35697,
+      "time_source": "char",
+      "rank": 0.61,
+      "expect": {
+        "start_seq": 5,
+        "end_seq": 5,
+        "start_offset": 6,
+        "end_offset": 19,
+        "start_ms": 32786,
+        "end_ms": 35697
+      },
+      "start_error_ms": 0,
+      "end_error_ms": 0
+    },
+    {
+      "candidate_id": "c09_filler_removed",
+      "text": "过去三年，我们服务了大概一百家会员企业，主要",
+      "normalized_text": "过去三年我们服务了大概一百家会员企业主要",
+      "start_seq": 2,
+      "end_seq": 2,
+      "start_offset": 0,
+      "end_offset": 26,
+      "start_ms": 8592,
+      "end_ms": 14174,
+      "time_source": "segment_ratio",
+      "rank": 0.69,
+      "expect": {
+        "start_seq": 2,
+        "end_seq": 2,
+        "start_offset": 0,
+        "end_offset": 26,
+        "start_ms": 8592,
+        "end_ms": 14074
+      },
+      "start_error_ms": 0,
+      "end_error_ms": 100
+    },
+    {
+      "candidate_id": "c10_span_3_4",
+      "text": "、被复用如果没有数据中台，销售走了，客户",
+      "normalized_text": "被复用如果没有数据中台销售走了客户",
+      "start_seq": 3,
+      "end_seq": 4,
+      "start_offset": 31,
+      "end_offset": 15,
+      "start_ms": 23630,
+      "end_ms": 28579,
+      "time_source": "mixed",
+      "rank": 0.88,
+      "expect": {
+        "start_seq": 3,
+        "end_seq": 4,
+        "start_offset": 31,
+        "end_offset": 15,
+        "start_ms": 23630,
+        "end_ms": 28606
+      },
+      "start_error_ms": 0,
+      "end_error_ms": 27
+    },
+    {
+      "candidate_id": "c11_span_6_7",
+      "text": "要经验所以知识库不是文档仓库，它应该",
+      "normalized_text": "要经验所以知识库不是文档仓库它应该",
+      "start_seq": 6,
+      "end_seq": 7,
+      "start_offset": 33,
+      "end_offset": 14,
+      "start_ms": 46781,
+      "end_ms": 51239,
+      "time_source": "mixed",
+      "rank": 0.72,
+      "expect": {
+        "start_seq": 6,
+        "end_seq": 7,
+        "start_offset": 33,
+        "end_offset": 14,
+        "start_ms": 46854,
+        "end_ms": 51239
+      },
+      "start_error_ms": 73,
+      "end_error_ms": 0
+    },
+    {
+      "candidate_id": "c12_span_1_2",
+      "text": "张桌子上过去三年，这个，我们服务了大",
+      "normalized_text": "张桌子上过去三年我们服务了大",
+      "start_seq": 1,
+      "end_seq": 2,
+      "start_offset": 28,
+      "end_offset": 13,
+      "start_ms": 6768,
+      "end_ms": 11486,
+      "time_source": "mixed",
+      "rank": 0.64,
+      "expect": {
+        "start_seq": 1,
+        "end_seq": 2,
+        "start_offset": 28,
+        "end_offset": 13,
+        "start_ms": 6768,
+        "end_ms": 11594
+      },
+      "start_error_ms": 0,
+      "end_error_ms": 108
+    },
+    {
+      "candidate_id": "c25_dup_long",
+      "text": "当图谱跑起来以后，招商就不再是个人能力，而是平台",
+      "normalized_text": "当图谱跑起来以后招商就不再是个人能力而是平台",
+      "start_seq": 9,
+      "end_seq": 9,
+      "start_offset": 0,
+      "end_offset": 23,
+      "start_ms": 61359,
+      "end_ms": 65901,
+      "time_source": "segment_ratio",
+      "rank": 0.93,
+      "expect": {
+        "start_seq": 9,
+        "end_seq": 9,
+        "start_offset": 0,
+        "end_offset": 23,
+        "start_ms": 61359,
+        "end_ms": 65847
+      },
+      "start_error_ms": 0,
+      "end_error_ms": 54
+    },
+    {
+      "candidate_id": "c30_short_s2",
+      "text": "过去三年，这个，我们服务",
+      "normalized_text": "过去三年我们服务",
+      "start_seq": 2,
+      "end_seq": 2,
+      "start_offset": 0,
+      "end_offset": 11,
+      "start_ms": 8592,
+      "end_ms": 11073,
+      "time_source": "segment_ratio",
+      "rank": 0.55,
+      "expect": {
+        "start_seq": 2,
+        "end_seq": 2,
+        "start_offset": 0,
+        "end_offset": 11,
+        "start_ms": 8592,
+        "end_ms": 11113
+      },
+      "start_error_ms": 0,
+      "end_error_ms": 40
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "c01_exact_s1",
+      "kind": "verbatim",
+      "declared_seq": 1,
+      "rank": 0.91,
+      "expect_keep": true,
+      "verdict": {
+        "candidate_id": "c01_exact_s1",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "我们做会员空间，本质上不是租场地，而"
+    },
+    {
+      "candidate_id": "c02_exact_s6",
+      "kind": "verbatim",
+      "declared_seq": 6,
+      "rank": 0.77,
+      "expect_keep": true,
+      "verdict": {
+        "candidate_id": "c02_exact_s6",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "资源对接最难的不是介绍认识，而是判断两边到"
+    },
+    {
+      "candidate_id": "c03_exact_s9",
+      "kind": "verbatim",
+      "declared_seq": 9,
+      "rank": 0.95,
+      "expect_keep": true,
+      "verdict": {
+        "candidate_id": "c03_exact_s9",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "当图谱跑起来以后，招商就不再是"
+    },
+    {
+      "candidate_id": "c04_punct_keep_orig",
+      "kind": "verbatim",
+      "declared_seq": 3,
+      "rank": 0.83,
+      "expect_keep": true,
+      "verdict": {
+        "candidate_id": "c04_punct_keep_orig",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "所以第一件事，就是把会员数据沉淀下来，让每一次对接"
+    },
+    {
+      "candidate_id": "c05_punct_removed",
+      "kind": "punctuation_removed",
+      "declared_seq": 3,
+      "rank": 0.66,
+      "expect_keep": false,
+      "verdict": {
+        "candidate_id": "c05_punct_removed",
+        "kept": false,
+        "discard_reason": "duplicate",
+        "similarity": 1.0,
+        "duplicate_of": "c04_punct_keep_orig"
+      },
+      "text": "所以第一件事就是把会员数据沉淀下来让每一次对接"
+    },
+    {
+      "candidate_id": "c06_punct_swapped",
+      "kind": "punctuation_swapped",
+      "declared_seq": 4,
+      "rank": 0.58,
+      "expect_keep": true,
+      "verdict": {
+        "candidate_id": "c06_punct_swapped",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "如果没有数据中台；销售走了；客户关系也就跟着"
+    },
+    {
+      "candidate_id": "c07_fullwidth_digit",
+      "kind": "fullwidth_halfwidth",
+      "declared_seq": 5,
+      "rank": 0.74,
+      "expect_keep": true,
+      "verdict": {
+        "candidate_id": "c07_fullwidth_digit",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "我们把招商拆成　７　个动作，从线索到签约"
+    },
+    {
+      "candidate_id": "c08_fullwidth_mixed",
+      "kind": "fullwidth_halfwidth",
+      "declared_seq": 6,
+      "rank": 0.61,
+      "expect_keep": true,
+      "verdict": {
+        "candidate_id": "c08_fullwidth_mixed",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "成　７　个动作，从线索到签约"
+    },
+    {
+      "candidate_id": "c09_filler_removed",
+      "kind": "filler_removed",
+      "declared_seq": 2,
+      "rank": 0.69,
+      "expect_keep": true,
+      "verdict": {
+        "candidate_id": "c09_filler_removed",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "过去三年，我们服务了大概一百家会员企业，主要"
+    },
+    {
+      "candidate_id": "c10_span_3_4",
+      "kind": "cross_segment",
+      "declared_seq": 3,
+      "rank": 0.88,
+      "expect_keep": true,
+      "verdict": {
+        "candidate_id": "c10_span_3_4",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "、被复用如果没有数据中台，销售走了，客户"
+    },
+    {
+      "candidate_id": "c11_span_6_7",
+      "kind": "cross_segment",
+      "declared_seq": 6,
+      "rank": 0.72,
+      "expect_keep": true,
+      "verdict": {
+        "candidate_id": "c11_span_6_7",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "要经验所以知识库不是文档仓库，它应该"
+    },
+    {
+      "candidate_id": "c12_span_1_2",
+      "kind": "cross_segment",
+      "declared_seq": 1,
+      "rank": 0.64,
+      "expect_keep": true,
+      "verdict": {
+        "candidate_id": "c12_span_1_2",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "张桌子上过去三年，这个，我们服务了大"
+    },
+    {
+      "candidate_id": "c13_rewrite_paraphrase",
+      "kind": "rewrite",
+      "declared_seq": 5,
+      "rank": 0.8,
+      "expect_keep": false,
+      "verdict": {
+        "candidate_id": "c13_rewrite_paraphrase",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "我们把招商分成七个环节，每一步都设了标准流程和时限。"
+    },
+    {
+      "candidate_id": "c14_rewrite_reorder",
+      "kind": "rewrite",
+      "declared_seq": 5,
+      "rank": 0.78,
+      "expect_keep": false,
+      "verdict": {
+        "candidate_id": "c14_rewrite_reorder",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "从线索到签约，我们把招商拆成 7 个动作，每一步有时限和标准作业流程。"
+    },
+    {
+      "candidate_id": "c15_rewrite_addword",
+      "kind": "rewrite",
+      "declared_seq": 7,
+      "rank": 0.75,
+      "expect_keep": false,
+      "verdict": {
+        "candidate_id": "c15_rewrite_addword",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "所以知识库不是文档仓库，它应该认真回答新人在第三天遇到的真实问题。"
+    },
+    {
+      "candidate_id": "c16_rewrite_synonym",
+      "kind": "rewrite",
+      "declared_seq": 6,
+      "rank": 0.7,
+      "expect_keep": false,
+      "verdict": {
+        "candidate_id": "c16_rewrite_synonym",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "资源对接最难的不是介绍认识，而是判断两边到底能不能互补，这种判断依靠经验。"
+    },
+    {
+      "candidate_id": "c17_rewrite_condense",
+      "kind": "rewrite",
+      "declared_seq": 3,
+      "rank": 0.68,
+      "expect_keep": false,
+      "verdict": {
+        "candidate_id": "c17_rewrite_condense",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "第一件事是把会员数据沉淀下来，让每一次对接都能记录和复用。"
+    },
+    {
+      "candidate_id": "c18_rewrite_negation",
+      "kind": "rewrite",
+      "declared_seq": 4,
+      "rank": 0.6,
+      "expect_keep": false,
+      "verdict": {
+        "candidate_id": "c18_rewrite_negation",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "如果没有数据中台，销售走了，客户关系也不会跟着走。"
+    },
+    {
+      "candidate_id": "c19_splice_2_4",
+      "kind": "splice",
+      "declared_seq": 3,
+      "rank": 0.85,
+      "expect_keep": false,
+      "verdict": {
+        "candidate_id": "c19_splice_2_4",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "企业，嗯，主要是本地的制如果没有数据中台，销售走"
+    },
+    {
+      "candidate_id": "c20_splice_3_6",
+      "kind": "splice",
+      "declared_seq": 4,
+      "rank": 0.82,
+      "expect_keep": false,
+      "verdict": {
+        "candidate_id": "c20_splice_3_6",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "所以第一件事，就是把会员数据绍认识，而是判断两边到底"
+    },
+    {
+      "candidate_id": "c21_splice_1_9",
+      "kind": "splice",
+      "declared_seq": 5,
+      "rank": 0.81,
+      "expect_keep": false,
+      "verdict": {
+        "candidate_id": "c21_splice_1_9",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "本质上不是租场地，而当图谱跑起来以后，招"
+    },
+    {
+      "candidate_id": "c22_homophone",
+      "kind": "homophone",
+      "declared_seq": 8,
+      "rank": 0.73,
+      "expect_keep": false,
+      "verdict": {
+        "candidate_id": "c22_homophone",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "我们今年要做的，是把一百家企业的供需做成一张动态的图普"
+    },
+    {
+      "candidate_id": "c23_homophone_2",
+      "kind": "homophone",
+      "declared_seq": 9,
+      "rank": 0.71,
+      "expect_keep": false,
+      "verdict": {
+        "candidate_id": "c23_homophone_2",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "当图谱跑起来以后，招商就不再是个人能力，平抬"
+    },
+    {
+      "candidate_id": "c24_out_of_window",
+      "kind": "out_of_window",
+      "declared_seq": 2,
+      "rank": 0.9,
+      "expect_keep": false,
+      "verdict": {
+        "candidate_id": "c24_out_of_window",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "所以知识库不是文档仓库，它应该回答新人在"
+    },
+    {
+      "candidate_id": "c25_dup_long",
+      "kind": "verbatim",
+      "declared_seq": 9,
+      "rank": 0.93,
+      "expect_keep": true,
+      "verdict": {
+        "candidate_id": "c25_dup_long",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "当图谱跑起来以后，招商就不再是个人能力，而是平台"
+    },
+    {
+      "candidate_id": "c26_dup_short",
+      "kind": "verbatim",
+      "declared_seq": 9,
+      "rank": 0.52,
+      "expect_keep": false,
+      "verdict": {
+        "candidate_id": "c26_dup_short",
+        "kept": false,
+        "discard_reason": "duplicate",
+        "similarity": 0.9091,
+        "duplicate_of": "c25_dup_long"
+      },
+      "text": "当图谱跑起来以后，招商就不再是个人能力，而是"
+    },
+    {
+      "candidate_id": "c27_dup_similar",
+      "kind": "verbatim",
+      "declared_seq": 9,
+      "rank": 0.41,
+      "expect_keep": false,
+      "verdict": {
+        "candidate_id": "c27_dup_similar",
+        "kept": false,
+        "discard_reason": "duplicate",
+        "similarity": 0.9091,
+        "duplicate_of": "c25_dup_long"
+      },
+      "text": "谱跑起来以后，招商就不再是个人能力，而是平台"
+    },
+    {
+      "candidate_id": "c28_punct_only",
+      "kind": "punct_only",
+      "declared_seq": 3,
+      "rank": 0.99,
+      "expect_keep": false,
+      "verdict": {
+        "candidate_id": "c28_punct_only",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "，。！？……"
+    },
+    {
+      "candidate_id": "c29_empty",
+      "kind": "empty",
+      "declared_seq": 3,
+      "rank": 0.98,
+      "expect_keep": false,
+      "verdict": {
+        "candidate_id": "c29_empty",
+        "kept": false,
+        "discard_reason": "not_verbatim",
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "   "
+    },
+    {
+      "candidate_id": "c30_short_s2",
+      "kind": "verbatim",
+      "declared_seq": 2,
+      "rank": 0.55,
+      "expect_keep": true,
+      "verdict": {
+        "candidate_id": "c30_short_s2",
+        "kept": true,
+        "discard_reason": null,
+        "similarity": null,
+        "duplicate_of": null
+      },
+      "text": "过去三年，这个，我们服务"
+    }
+  ]
+}

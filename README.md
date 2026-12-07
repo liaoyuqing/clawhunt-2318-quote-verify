@@ -72,12 +72,22 @@ python -m pytest tests -q --ignore=tests/test_persist_pg.py
 
 ```powershell
 $env:QV_PG_DSN = "postgresql+psycopg://<user>:<password>@<host>:<port>/<database>"
-python scripts/pg_setup.py            # 建独立 schema qv2318 并跑 alembic upgrade head
-python -m pytest tests -q             # 全部 37 条
+python scripts/pg_setup.py            # 建独立 schema qv2318 并把迁移真正落进去
+python -m pytest tests -o addopts= -q # 全部 37 条（末行打印 37 passed）
 ```
 
-脚本 `scripts/pg_setup.py` 用独立 schema `qv2318` 隔离，避免与其他工单共用同一个测试库时
-撞表名；它只创建 schema 与表，不删任何已有数据。
+`scripts/pg_setup.py` 的实际输出会自证表落在哪个 schema：`columns: 22`、
+`tables: ['qv2318.alembic_version', 'qv2318.ip_output_versions']`、
+`alembic_version tables: ['qv2318.alembic_version']`、`alembic current: 0001_ip_output_versions (head)`。
+脚本在结尾做三项硬校验：目标 schema 里列数不能是 0、`public` 里不能留任何残留表、
+版本表必须在 `qv2318` 里；任一项不满足直接退出码 1，不会出现「head 了却 0 列」的自相矛盾输出。
+
+**为什么需要显式切 search_path**：Alembic 默认连接后 `search_path` 是 `"$user", public`，
+只 `create schema qv2318` 而不改 `search_path`、不设 `version_table_schema` 时，
+`op.create_table` 和版本表都会悄悄建到 `public`；而 `tests/test_persist_pg.py` 的 fixture
+会 `set search_path to qv2318`，于是 4 条写库用例全部报 `UndefinedTable`。修复在
+`migrations/env.py`：连接后 `create schema if not exists` → `set search_path to qv2318`，
+并在 `context.configure()` 里带 `include_schemas=True` 与 `version_table_schema=qv2318`。
 
 ## 验收对照（对应 acceptance_criteria）
 

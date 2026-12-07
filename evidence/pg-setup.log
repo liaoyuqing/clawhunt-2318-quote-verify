@@ -1,0 +1,30 @@
+﻿database: qv2318
+server: PostgreSQL 16.16
+schema: qv2318
+session search_path (server default): "$user", public
+columns: 22
+  id               uuid
+  org_id           uuid
+  site_id          uuid
+  project_id       uuid
+  transcript_id    character varying
+  output_type      character varying
+  candidate_id     character varying
+  text             text
+  normalized_text  text
+  start_seq        integer
+  end_seq          integer
+  start_offset     integer
+  end_offset       integer
+  start_ms         integer
+  end_ms           integer
+  time_source      character varying
+  rank             double precision
+  payload          jsonb
+  created_at       timestamp with time zone
+  created_by       uuid
+  updated_at       timestamp with time zone
+  deleted_at       timestamp with time zone
+tables: ['qv2318.alembic_version', 'qv2318.ip_output_versions']
+alembic_version tables: ['qv2318.alembic_version']
+alembic current: 0001_ip_output_versions (head)

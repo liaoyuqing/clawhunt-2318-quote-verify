@@ -99,6 +99,11 @@ python -m pytest tests -o addopts= -q # 全部 37 条（末行打印 37 passed�
 
 完整机器可读状态：`evidence/ac2318-checks.log`（固定字段 AC / 状态项 / 期望值 / 实测值 / 证据文件）。
 
+连库相关的两份原始输出：`evidence/pg-setup.log`（迁移落点自证：`columns: 22`、
+`tables: ['qv2318.alembic_version', 'qv2318.ip_output_versions']`）、
+`evidence/pytest-pg.log`（4 条写库用例逐条 PASSED，末行 `4 passed`）、
+`evidence/pytest-full.log:2`（全量 `37 passed`）。
+
 ## 夹具怎么来的（为什么 AC2 不是循环论证）
 
 `scripts/make_fixture.py` 先造一条**真值时间轴**（带 ±60 ms 抖动），再据此生成 9 段虚构
@@ -135,3 +140,7 @@ python scripts/run_evidence.py    # 重算证据日志、判定明细、时间�
    改成 `bulk_insert_mappings` 与分批提交。
 5. **填充词表是静态的**：`FILLER_WORDS` 为内置常量，未做成可配置；不同主播的口头禅需要
    按项目配置扩展。
+6. **迁移只在 PostgreSQL 16 上验证过**：`migrations/env.py` 用 `set search_path` + `version_table_schema`
+   把对象落进 `qv2318`，这套写法在 PG16 实测通过；换到 MySQL/SQLite 或多 schema 多租户布局时需要
+   改写（`include_schemas=True` 在多 schema 库里会让 autogenerate 扫全部 schema，本单未用 autogenerate，
+   但后续若引入需重新评估）。

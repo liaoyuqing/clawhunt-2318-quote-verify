@@ -14,4 +14,4 @@ tests/test_persist_pg.py::test_second_batch_duplicate_skipped_against_database P
 tests/test_persist_pg.py::test_load_existing_quotes_excludes_soft_deleted PASSED [ 75%]
 tests/test_persist_pg.py::test_unique_constraint_blocks_same_candidate_twice PASSED [100%]
 
-============================== 4 passed in 5.78s ==============================
+============================== 4 passed in 9.32s ==============================

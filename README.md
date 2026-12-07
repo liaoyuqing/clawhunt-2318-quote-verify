@@ -64,7 +64,7 @@ python -m pip install -r requirements.txt
 不连数据库（归一化、相似度、逐字校验、定位、去重、统计，共 33 条）：
 
 ```powershell
-python -m pytest tests -q --ignore=tests/test_persist_pg.py
+python -m pytest tests --ignore=tests/test_persist_pg.py    # 33 passed
 ```
 
 连真实 PostgreSQL 16 跑写库用例（共 4 条）。连接串**只从环境变量** `QV_PG_DSN` 读取，
@@ -73,7 +73,7 @@ python -m pytest tests -q --ignore=tests/test_persist_pg.py
 ```powershell
 $env:QV_PG_DSN = "postgresql+psycopg://<user>:<password>@<host>:<port>/<database>"
 python scripts/pg_setup.py            # 建独立 schema qv2318 并把迁移真正落进去
-python -m pytest tests -o addopts= -q # 全部 37 条（末行打印 37 passed）
+python -m pytest tests                # 全部 37 条，末行打印 "37 passed in ..."
 ```
 
 `scripts/pg_setup.py` 的实际输出会自证表落在哪个 schema：`columns: 22`、
@@ -102,7 +102,10 @@ python -m pytest tests -o addopts= -q # 全部 37 条（末行打印 37 passed�
 连库相关的两份原始输出：`evidence/pg-setup.log`（迁移落点自证：`columns: 22`、
 `tables: ['qv2318.alembic_version', 'qv2318.ip_output_versions']`）、
 `evidence/pytest-pg.log`（4 条写库用例逐条 PASSED，末行 `4 passed`）、
-`evidence/pytest-full.log:2`（全量 `37 passed`）。
+`evidence/pytest-full.log:2`（全量 `37 passed in 11.35s`）。
+
+> 提示：`pyproject.toml` 里已设 `addopts = "-q"`，所以 `python -m pytest tests` 就会打印
+> `37 passed`；再叠加一个 `-q` 变成 `-qq` 反而会把汇总行吞掉，复现时不要重复加 `-q`。
 
 ## 夹具怎么来的（为什么 AC2 不是循环论证）
 
